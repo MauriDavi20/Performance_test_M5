@@ -1,0 +1,11 @@
+Justification of decisions made:
+
+In this document, I explain how and why I made certain modifications to the submitted Excel file.
+
+First, I removed the `warehousecity` column entirely from the ER model, keeping only the `suppliercity` column, as the information was repetitive and potentially unnecessary or redundant.
+
+There is a great deal of repeated information within the table—such as the same city appearing multiple times—across all rows.
+
+Regarding the `movementType` column, I modified the properties in the entity-relationship model because the movement types were unclear; I replaced them with: International, Local, and National.
+
+Finally, I decided to modify the `UnitPrice` table. The original unit prices were unrealistic, so I updated them to values ​​that are more plausible.
